@@ -1,0 +1,5 @@
+Combined Documents:
+
+1. combined.txt: 'hello worldworld'
+2. test.txt: 'hello world'
+3. world.txt: 'world'

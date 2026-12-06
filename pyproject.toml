@@ -1,0 +1,22 @@
+[project]
+name = "agent-harness-build"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "revathikrishapk", email = "revathikrishnapk@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "mcp>=2.3.0",
+    "ollama>=0.6.5",
+    "openai>=3.65.0",
+    "pydantic>=2.14.4",
+]
+
+[project.scripts]
+agent-harness-build = "agent_harness_build:main"
+
+[build-system]
+requires = ["uv_build>=0.13.0,<0.14.0"]
+build-backend = "uv_build"
